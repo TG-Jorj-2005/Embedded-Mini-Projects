@@ -164,3 +164,11 @@ SPI
 OneWire
 DallasTemperature
 ```
+
+---
+
+# 🔐 RFID Access Control — Arduino Uno + ESP32
+
+A two-board access-control mockup built for the *Proiectarea Microprocesoarelor* course. The **ESP32 DevKit** reads cards with an **RC522** RFID reader (SPI), keeps the authorized-card list and an access journal in flash (LittleFS) and serves a monitoring web page. The **Arduino Uno** drives the simulated door: a 0.96" I²C OLED display, status LEDs and a passive buzzer. The two boards talk over a UART link with acknowledgements, retransmissions and a heartbeat (5 V ↔ 3.3 V level shifting with a resistor divider).
+
+Full description, wiring, UART protocol, build/upload steps and test plan (in Romanian): **[RFID-Access-Control/](RFID-Access-Control/)**.
